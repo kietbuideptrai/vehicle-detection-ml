@@ -139,6 +139,12 @@ Checkpoint lưu: `state_dict`, `config`, `seed`, `epoch`, `val_f1`, `git_commit`
 | C — Eval & experiments | điền tên | Metrics, confusion matrix, ablation, baseline, bảng kết quả | `evaluate.py`, `docs/RESULTS.md` |
 | D — Demo & docs | điền tên | CLI predict, Gradio, video demo, README, slides | `predict.py`, `app_cnn.py`, cập nhật `PRESENTATION.md` |
 
+> [!note] Thành viên repo (cập nhật 2026-11-30)
+> Chủ repo: `kietbuideptrai` (admin). Đã gửi lời mời **write/push** tới
+> `GIaHan411`, `qhuy99999` và `Waanyo1311` (liên lạc: `minhquan131106@gmail.com`).
+> Các lời mời đang chờ chấp nhận; danh sách collaborator chính thức sẽ hiện sau khi accept.
+> Bảng vai trò phía trên để trống tên theo yêu cầu — nhóm tự điền khi chốt.
+
 **Quy ước nhóm**
 
 - Mỗi người làm trên branch `feature/<vai-trò>-<tên-ngắn>`, mở PR, ít nhất 1 người khác review.
