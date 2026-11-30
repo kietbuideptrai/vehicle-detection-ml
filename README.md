@@ -21,7 +21,8 @@ status: in-progress
 
 > [!tip] Hướng đi tiếp theo
 > Nhóm đang chuyển sang **tự viết CNN bằng PyTorch thuần** (không Ultralytics, không pretrained weights).
-> Xem [kế hoạch 6 tuần cho nhóm 4 người](docs/CNN_FROM_SCRATCH_PLAN.md).
+> Xem [kế hoạch 6 tuần cho nhóm 4 người](docs/CNN_FROM_SCRATCH_PLAN.md) và
+> [quy trình clone/branch/PR cho cả nhóm](CONTRIBUTING.md).
 
 ## Cài đặt
 
