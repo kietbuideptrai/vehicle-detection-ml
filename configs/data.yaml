@@ -1,0 +1,17 @@
+# Template / fallback data.yaml.
+# Khi chạy `download-data`, Roboflow sẽ tạo data.yaml riêng trong data/vehicle-detection-.../
+# và lệnh train/eval sẽ tự dùng file đó.
+
+path: ../data/vehicle-detection-by9xs
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: car
+  1: truck
+  2: bus
+  3: motorbike
+  4: microbus
+
+nc: 5

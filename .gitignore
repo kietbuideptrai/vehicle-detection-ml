@@ -1,0 +1,30 @@
+# Python / virtual env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data & model weights (download separately)
+data/
+weights/
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Demo outputs
+outputs/*
+!outputs/.gitkeep
+assets/sample_traffic.jpg
+assets/sample_motorbike.jpg
+assets/*.mp4
+
+# Env / secrets
+.env
+
+# Obsidian / OS
+.trash/
+.DS_Store
